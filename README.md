@@ -36,8 +36,19 @@ omarchy theme remove lunar-ultrawide
 
 This theme works standalone on stock Omarchy with the static `1-apollo-earthrise.webp` wallpaper. If you want cursor-driven 3-layer parallax motion (`0.15x` stars, `0.45x` Earthrise, `1.0x` lunar surface):
 
-1. Install the companion background plugin: [`omarchy-parallax-background`](https://github.com/daveplatt71/omarchy-parallax-background)
-2. Grab the 3-layer WebP assets, optional `post-boot.d` restore hook for `owed.service`, and authoring skill from [`omarchy-parallax`](https://github.com/daveplatt71/omarchy-parallax).
+1. Install the companion background plugin ([`omarchy-parallax-background`](https://github.com/daveplatt71/omarchy-parallax-background)):
+
+   ```bash
+   omarchy plugin add https://github.com/daveplatt71/omarchy-parallax-background --enable
+   ```
+
+2. Grab the 3-layer WebP assets, optional `post-boot.d` restore hook for `owed.service`, and authoring skill from [`omarchy-parallax`](https://github.com/daveplatt71/omarchy-parallax):
+
+   ```bash
+   git clone https://github.com/daveplatt71/omarchy-parallax.git ~/Work/omarchy-parallax
+   cd ~/Work/omarchy-parallax
+   ./scripts/link.sh
+   ```
 
 ## Credits & License
 
