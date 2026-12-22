@@ -4,6 +4,10 @@ A dark space-slate [Omarchy](https://omarchy.org/) theme pairing a crisp `#05070
 
 ![Lunar Ultrawide preview](preview.png)
 
+## Wallpaper
+
+![Apollo Earthrise (5120×1440)](backgrounds/1-apollo-earthrise.webp)
+
 ## Palette Highlights
 
 - **Mode**: Dark
